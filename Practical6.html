@@ -8,23 +8,23 @@
 <body>
   <h1>Student Registration</h1>
   <form>
-    <p>Name: <input type="text" name="name"></p>
-    <p>Password: <input type="password" name="password"></p>
+    <p><label>Name: <input type="text" name="name"></label></p>
+    <p><label>Password: <input type="password" name="password"></label></p>
     <p>Gender:
-      <input type="radio" name="gender"> Female
-      <input type="radio" name="gender"> Male
+      <label><input type="radio" name="gender"> Female</label>
+      <label><input type="radio" name="gender"> Male</label>
     </p>
     <p>Interests:
-      <input type="checkbox"> Coding
-      <input type="checkbox"> Sports
+      <label><input type="checkbox"> Coding</label>
+      <label><input type="checkbox"> Sports</label>
     </p>
-    <p>Branch:
+    <p><label>Branch:
       <select name="branch">
         <option>CSE</option>
         <option>ECE</option>
-      </select>
+      </select></label>
     </p>
-    <p>Address:<br><textarea rows="3" cols="30"></textarea></p>
+    <p><label>Address:<br><textarea rows="3" cols="30"></textarea></label></p>
     <button type="submit">Register</button>
     <button type="reset">Clear</button>
   </form>
